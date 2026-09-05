@@ -2,6 +2,7 @@ package net.entropy.cobblesona;
 
 import com.mojang.logging.LogUtils;
 import net.entropy.cobblesona.block.ModBlocks;
+import net.entropy.cobblesona.component.ModDataComponents;
 import net.entropy.cobblesona.item.ModCreativemodeTabs;
 import net.entropy.cobblesona.item.ModItems;
 import net.minecraft.network.chat.Component;
@@ -38,6 +39,7 @@ public class CobbleSona {
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModDataComponents.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

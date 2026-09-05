@@ -1,6 +1,7 @@
 package net.entropy.cobblesona.item;
 
 import net.entropy.cobblesona.CobbleSona;
+import net.entropy.cobblesona.component.ModDataComponents;
 import net.entropy.cobblesona.item.custom.MetaNavigatorItem;
 import net.entropy.cobblesona.item.custom.StampCardItem;
 import net.minecraft.network.chat.Component;
@@ -21,7 +22,8 @@ public class ModItems {
             () -> new MetaNavigatorItem(new Item.Properties()));
 
     public static final DeferredItem<Item> STAMP_CARD = ITEMS.register("stamp_card",
-            () -> new StampCardItem(new Item.Properties()));
+            () -> new StampCardItem(new Item.Properties()
+                    .component(ModDataComponents.STAMPCOUNT, 0)));
 
     public static final DeferredItem<Item> MASQUERADEMASK = ITEMS.register("masquerade_mask",
             () -> new Item(new Item.Properties()));

@@ -26,6 +26,7 @@
   "text.entropyscobblemon.no_stamp_card": "Try crafting a stamp card to collect stamps!",
   "text.entropyscobblesona.stamp_card_full": "Your stamp card is full!",
   "text.entropyscobblesona.stamp_not_clickable": "This stamp has been claimed already!",
+  "text.entropyscobblesona.display_stamp_count": "Your current stamp count is %s/%d",
 
   "item.entropyscobblesona.pancakes": "Pancakes",
   "text.entropyscobblesona.pancakes.tooltip": "I thought I heard something about delicious pancakes..."

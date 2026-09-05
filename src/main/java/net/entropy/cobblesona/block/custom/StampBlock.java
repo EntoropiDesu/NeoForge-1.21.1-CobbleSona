@@ -1,6 +1,7 @@
 package net.entropy.cobblesona.block.custom;
-
+import net.entropy.cobblesona.component.ModDataComponents;
 import net.entropy.cobblesona.item.ModItems;
+import net.entropy.cobblesona.item.custom.StampCardItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.InteractionHand;
@@ -28,19 +29,25 @@ public class StampBlock extends Block {
                                                        Level level, @NotNull BlockPos pos, @NotNull Player player,
                                                        @NotNull InteractionHand hand, @NotNull BlockHitResult hitResult) {
         if(!level.isClientSide()) {
-            boolean currentState = state.getValue(CLICKABLE);
-            boolean canReceiveStamp = false;
             //check if itemstack.getitem.getitem in hand slot is a stamp card.
             if(stack.getItem().getClass() == ModItems.STAMP_CARD.get().getClass()) {
+                Boolean clickable = state.getValue(StampBlock.CLICKABLE);
+                Integer stampCount = player.getItemInHand(hand).getOrDefault(ModDataComponents.STAMPCOUNT, 0);
+                if (!clickable) {
+                    player.sendSystemMessage(Component.translatable("text.entropyscobblesona.stamp_not_clickable"));
+                    return ItemInteractionResult.FAIL;
+                }
+                if (stampCount >= StampCardItem.maxStamps) {
+                    player.sendSystemMessage(Component.translatable("text.entropyscobblesona.stamp_card_full"));
+                    return ItemInteractionResult.FAIL;
+                }
+                player.getItemInHand(hand).set(ModDataComponents.STAMPCOUNT, stampCount + 1);
                 level.setBlockAndUpdate(pos, state.setValue(CLICKABLE, false));
             }
             else {
                 player.sendSystemMessage(Component.translatable("text.entropyscobblemon.no_stamp_card"));
             }
-            //set canReceiveStamp to whether it's a stamp card and if the stamp count is < 6
-
         }
-
         return ItemInteractionResult.SUCCESS;
     }
 
