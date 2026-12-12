@@ -18,26 +18,26 @@ import java.util.List;
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(CobbleSona.MOD_ID);
 
-    public static final DeferredItem<Item> METANAVIGATOR = ITEMS.register("meta_navigator",
+    public static final DeferredItem<Item> META_NAVIGATOR = ITEMS.register("meta_navigator",
             () -> new MetaNavigatorItem(new Item.Properties()));
 
     public static final DeferredItem<Item> STAMP_CARD = ITEMS.register("stamp_card",
             () -> new StampCardItem(new Item.Properties()
                     .component(ModDataComponents.STAMPCOUNT, 0)));
 
-    public static final DeferredItem<Item> MASQUERADEMASK = ITEMS.register("masquerade_mask",
+    public static final DeferredItem<Item> MASQUERADE_MASK = ITEMS.register("masquerade_mask",
             () -> new Item(new Item.Properties()));
 
-    public static final DeferredItem<Item> KNIGHTMASK = ITEMS.register("knight_mask",
+    public static final DeferredItem<Item> KNIGHT_MASK = ITEMS.register("knight_mask",
             () -> new Item(new Item.Properties()));
 
-    public static final DeferredItem<Item> TENGUMASK = ITEMS.register("tengu_mask",
+    public static final DeferredItem<Item> TENGU_MASK = ITEMS.register("tengu_mask",
             () -> new Item(new Item.Properties()));
 
-    public static final DeferredItem<Item> WHITEVELVET = ITEMS.register("white_velvet_fabric",
+    public static final DeferredItem<Item> WHITE_VELVET_FABRIC = ITEMS.register("white_velvet_fabric",
             () -> new Item(new Item.Properties()));
 
-    public static final DeferredItem<Item> COGNITIVEFABRIC = ITEMS.register("cognitive_fabric",
+    public static final DeferredItem<Item> COGNITIVE_FABRIC = ITEMS.register("cognitive_fabric",
             () -> new Item(new Item.Properties()));
 
     public static final DeferredItem<Item> PANCAKES = ITEMS.register("pancakes",

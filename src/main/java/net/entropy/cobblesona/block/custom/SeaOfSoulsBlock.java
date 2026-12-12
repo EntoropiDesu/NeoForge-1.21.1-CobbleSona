@@ -33,13 +33,13 @@ public class SeaOfSoulsBlock extends Block {
     public void stepOn(@NotNull Level level, @NotNull BlockPos pos, @NotNull BlockState state, @NotNull Entity entity) {
         if(entity instanceof ItemEntity itemEntity && level.dimension() == Level.NETHER) {
             if(isValidItem(itemEntity.getItem())) {
-                itemEntity.setItem(new ItemStack(ModItems.MASQUERADEMASK.get(), itemEntity.getItem().getCount()));
+                itemEntity.setItem(new ItemStack(ModItems.MASQUERADE_MASK.get(), itemEntity.getItem().getCount()));
             }
             if(itemEntity.getItem().getItem() == Items.IRON_INGOT) {
-                itemEntity.setItem(new ItemStack(ModItems.KNIGHTMASK.get(), itemEntity.getItem().getCount()));
+                itemEntity.setItem(new ItemStack(ModItems.KNIGHT_MASK.get(), itemEntity.getItem().getCount()));
             }
             if(itemEntity.getItem().getItem() == ModItems.PANCAKES.get()) {
-                itemEntity.setItem(new ItemStack(ModItems.TENGUMASK.get(), itemEntity.getItem().getCount()));
+                itemEntity.setItem(new ItemStack(ModItems.TENGU_MASK.get(), itemEntity.getItem().getCount()));
             }
         }
 

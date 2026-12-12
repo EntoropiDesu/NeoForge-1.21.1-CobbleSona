@@ -17,19 +17,19 @@ public class ModCreativemodeTabs {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CobbleSona.MOD_ID);
 
     public static final Supplier<CreativeModeTab> COBBLESONA_ITEMS_TAB = CREATIVE_MODE_TAB.register("cobblesona_items_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.MASQUERADEMASK.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.MASQUERADE_MASK.get()))
                     .title(Component.translatable("creativetab.entropyscobblesona.cobblesona_items"))
                     .displayItems((itemDisplayParameters, output) -> {
-                        output.accept(ModItems.MASQUERADEMASK);
-                        output.accept(ModItems.KNIGHTMASK);
-                        output.accept(ModItems.TENGUMASK);
+                        output.accept(ModItems.MASQUERADE_MASK);
+                        output.accept(ModItems.KNIGHT_MASK);
+                        output.accept(ModItems.TENGU_MASK);
 
-                        output.accept(ModItems.COGNITIVEFABRIC);
-                        output.accept(ModItems.WHITEVELVET);
+                        output.accept(ModItems.COGNITIVE_FABRIC);
+                        output.accept(ModItems.WHITE_VELVET_FABRIC);
 
                         output.accept(ModItems.PANCAKES);
 
-                        output.accept(ModItems.METANAVIGATOR);
+                        output.accept(ModItems.META_NAVIGATOR);
                     }).build());
 
     public static final Supplier<CreativeModeTab> COBBLESONA_BLOCKS_TAB = CREATIVE_MODE_TAB.register("cobblesona_blocks_tab",

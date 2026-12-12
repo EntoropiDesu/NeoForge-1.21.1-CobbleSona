@@ -23,7 +23,7 @@ public class ModItemTagProvider extends ItemTagsProvider {
     @Override
     protected void addTags(HolderLookup.@NotNull Provider provider) {
         tag(ModTags.Items.TRANSFORMABLE_ITEMS)
-                .add(ModItems.WHITEVELVET.get())
+                .add(ModItems.WHITE_VELVET_FABRIC.get())
                 .add(Items.WHITE_WOOL);
     }
 }

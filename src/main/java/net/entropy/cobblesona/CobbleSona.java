@@ -70,9 +70,9 @@ public class CobbleSona {
         }
 
         if(event.getTabKey() == CreativeModeTabs.COMBAT) {
-            event.accept(ModItems.MASQUERADEMASK);
-            event.accept(ModItems.KNIGHTMASK);
-            event.accept(ModItems.TENGUMASK);
+            event.accept(ModItems.MASQUERADE_MASK);
+            event.accept(ModItems.KNIGHT_MASK);
+            event.accept(ModItems.TENGU_MASK);
         }
 
         if(event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS){
@@ -80,8 +80,8 @@ public class CobbleSona {
         }
 
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS){
-            event.accept(ModItems.WHITEVELVET);
-            event.accept(ModItems.COGNITIVEFABRIC);
+            event.accept(ModItems.WHITE_VELVET_FABRIC);
+            event.accept(ModItems.COGNITIVE_FABRIC);
         }
 
         if(event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
@@ -95,7 +95,8 @@ public class CobbleSona {
         }
 
         if(event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-            event.accept(ModItems.METANAVIGATOR);
+            event.accept(ModItems.META_NAVIGATOR);
+            event.accept(ModItems.STAMP_CARD);
         }
     }
 

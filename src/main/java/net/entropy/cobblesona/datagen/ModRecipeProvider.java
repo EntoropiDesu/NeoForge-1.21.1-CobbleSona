@@ -24,33 +24,33 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
     protected void buildRecipes(@NotNull RecipeOutput recipeOutput) {
         List<ItemLike> COGNITITE_SMELTABLES = List.of(ModBlocks.EMBEDDED_COGNITION);
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.METANAVIGATOR.get())
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.META_NAVIGATOR.get())
                 .pattern("IRI")
                 .pattern("RCR")
                 .pattern("IRI")
                 .define('I', Items.IRON_INGOT)
                 .define('R', Items.REDSTONE)
-                .define('C', ModItems.COGNITIVEFABRIC)
-                .unlockedBy("meta_unlocked", has(ModItems.COGNITIVEFABRIC)).
+                .define('C', ModItems.COGNITIVE_FABRIC)
+                .unlockedBy("meta_unlocked", has(ModItems.COGNITIVE_FABRIC)).
                 save(recipeOutput, "entropyscobblesona:meta_from_crafting");
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.METANAVIGATOR.get())
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.META_NAVIGATOR.get())
                 .pattern("RIR")
                 .pattern("ICI")
                 .pattern("RIR")
                 .define('I', Items.IRON_INGOT)
                 .define('R', Items.REDSTONE)
-                .define('C', ModItems.COGNITIVEFABRIC)
-                .unlockedBy("meta_unlocked", has(ModItems.COGNITIVEFABRIC))
+                .define('C', ModItems.COGNITIVE_FABRIC)
+                .unlockedBy("meta_unlocked", has(ModItems.COGNITIVE_FABRIC))
                 .save(recipeOutput, "entropyscobblesona:rotated_meta_from_crafting");
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.COGNITIVEFABRIC.get(), 9)
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.COGNITIVE_FABRIC.get(), 9)
                 .requires(ModBlocks.COGNITION_BLOCK)
                 .unlockedBy("has_cognition_block", has(ModBlocks.COGNITION_BLOCK.get()))
                 .save(recipeOutput, "entropyscobblesona:cognitite_from_block");
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.COGNITION_BLOCK.get(), 1)
-                .requires(ModItems.COGNITIVEFABRIC.get(), 9)
+                .requires(ModItems.COGNITIVE_FABRIC.get(), 9)
                 .unlockedBy("has_cognition_block", has(ModBlocks.COGNITION_BLOCK.get()))
                 .save(recipeOutput, "entropyscobblesona:block_from_cognitite");
 
@@ -60,8 +60,8 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .pattern("SS")
                 .define('S', Items.CUT_SANDSTONE)
                 .define('R', Items.REDSTONE)
-                .define('C', ModItems.COGNITIVEFABRIC)
-                .unlockedBy("meta_unlocked", has(ModItems.COGNITIVEFABRIC))
+                .define('C', ModItems.COGNITIVE_FABRIC)
+                .unlockedBy("meta_unlocked", has(ModItems.COGNITIVE_FABRIC))
                 .save(recipeOutput, "entropyscobblesona:sloth_door_crafting");
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.STAMP_CARD.get(), 1)
@@ -70,8 +70,8 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy("has_paper", has(Items.PAPER))
                 .save(recipeOutput, "entropyscobblesona:stamp_card_crafting");
 
-        modOreSmelting(recipeOutput, COGNITITE_SMELTABLES, RecipeCategory.MISC, ModItems.COGNITIVEFABRIC.get(), 1f, 200, "cognitite");
-        modOreBlasting(recipeOutput, COGNITITE_SMELTABLES, RecipeCategory.MISC, ModItems.COGNITIVEFABRIC.get(), 1f, 200, "cognitite");
+        modOreSmelting(recipeOutput, COGNITITE_SMELTABLES, RecipeCategory.MISC, ModItems.COGNITIVE_FABRIC.get(), 1f, 200, "cognitite");
+        modOreBlasting(recipeOutput, COGNITITE_SMELTABLES, RecipeCategory.MISC, ModItems.COGNITIVE_FABRIC.get(), 1f, 200, "cognitite");
     }
 
     //Helper functions below here

@@ -14,13 +14,13 @@ public class ModItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
-        basicItem(ModItems.COGNITIVEFABRIC.get());
-        basicItem(ModItems.KNIGHTMASK.get());
-        basicItem(ModItems.MASQUERADEMASK.get());
-        basicItem(ModItems.TENGUMASK.get());
-        basicItem(ModItems.METANAVIGATOR.get());
+        basicItem(ModItems.COGNITIVE_FABRIC.get());
+        basicItem(ModItems.KNIGHT_MASK.get());
+        basicItem(ModItems.MASQUERADE_MASK.get());
+        basicItem(ModItems.TENGU_MASK.get());
+        basicItem(ModItems.META_NAVIGATOR.get());
         basicItem(ModItems.PANCAKES.get());
-        basicItem(ModItems.WHITEVELVET.get());
+        basicItem(ModItems.WHITE_VELVET_FABRIC.get());
         basicItem(ModBlocks.SLOTH_DOOR.asItem());
     }
 }
