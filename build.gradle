@@ -28,6 +28,14 @@ sourceSets.main.resources {
 
 repositories {
     // Add here additional repositories if required by some of the dependencies below.
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+    exclusiveContent {
+        forRepository { maven { url = 'https://thedarkcolour.github.io/KotlinForForge/' } }
+        filter { includeGroup 'thedarkcolour' }
+    }
 }
 
 base {
@@ -116,6 +124,10 @@ configurations {
 }
 
 dependencies {
+    // Cobblemon (NeoForge) and its required language loader
+    implementation "maven.modrinth:cobblemon:${cobblemon_version_id}"
+    implementation "thedarkcolour:kotlinforforge-neoforge:${kff_version}"
+
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"

@@ -1,0 +1,19 @@
+{
+ "species": "cobblemon:jack_frost",
+ "order": 0,
+ "variations": [
+   {
+     "aspects": [],
+     "poser": "cobblemon:jack_frost",
+     "model": "cobblemon:jack_frost.geo",
+     "texture": "cobblemon:textures/pokemon/jack_frost/jack_frost.png",
+     "layers": []
+   },
+   {
+     "aspects": [
+       "shiny"
+     ],
+     "texture": "cobblemon:textures/pokemon/jack_frost/jack_frost_shiny.png"
+   }
+ ]
+}

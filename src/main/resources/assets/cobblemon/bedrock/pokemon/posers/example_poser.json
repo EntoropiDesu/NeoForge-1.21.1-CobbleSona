@@ -1,0 +1,83 @@
+{
+  "head": "head",
+  "portraitScale": 1,
+  "portraitTranslation": [ 0, 0, 0 ],
+  "profileScale": 1,
+  "profileTranslation": [ 0, 0, 0 ],
+  "animations": {
+    "faint": "q.bedrock_primary('yourpokemon', 'faint')",
+    "cry": "q.bedrock_stateful('yourpokemon', 'cry')",
+    "recoil": "q.bedrock_stateful('yourpokemon', 'recoil')",
+    "physical": "q.bedrock_primary('yourpokemon', 'physical', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('yourpokemon', 'special', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('yourpokemon', 'status', q.curve('symmetrical_wide'))",
+    "air_physical": "q.bedrock_primary('yourpokemon', 'air_physical', q.curve('symmetrical_wide'))",
+    "air_special": "q.bedrock_primary('yourpokemon', 'air_special', q.curve('symmetrical_wide'))",
+    "air_status": "q.bedrock_primary('yourpokemon', 'air_status', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+   "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head_ai')", "q.bedrock('jack_frost', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('jack_frost', 'blink')"]
+    },
+    "battle-flying": {
+      "poseTypes": ["HOVER"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head_ai')",
+        "q.bedrock('jack_frost', 'ground_idle')"
+      ],
+      "quirks": ["q.bedrock_quirk('yourpokemon', 'blink')"],
+      "namedAnimations": {
+        "physical": "q.bedrock_primary('yourpokemon', 'air_physical', q.curve('symmetrical'))",
+        "special": "q.bedrock_primary('yourpokemon', 'air_special', q.curve('symmetrical_wide'))",
+        "status": "q.bedrock_primary('yourpokemon', 'air_status', q.curve('symmetrical_wide'))"
+      }
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('yourpokemon', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('yourpokemon', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": ["q.look('head')", "q.bedrock('yourpokemon', 'ground_walk')"],
+      "quirks": ["q.bedrock_quirk('yourpokemon', 'blink')"]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('yourpokemon', 'water_idle')"
+      ],
+      "quirks": ["q.bedrock_quirk('yourpokemon', 'blink')"]
+    },
+    "hover": {
+      "poseName": "hover",
+      "poseTypes": ["HOVER"],
+      "quirks": ["q.bedrock_quirk('yourpokemon', 'blink')"],
+      "animations": ["q.look('head')", "q.bedrock('yourpokemon', 'ground_idle')"]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('yourpokemon', 'water_swim')"
+      ],
+      "quirks": ["q.bedrock_quirk('yourpokemon', 'blink')"]
+    },
+    "fly": {
+      "poseName": "fly",
+      "poseTypes": ["FLY"],
+      "quirks": ["q.bedrock_quirk('yourpokemon', 'blink')"],
+      "animations": ["q.look('head')", "q.bedrock('yourpokemon', 'ground_walk')"]
+    },
+	"sleep": {
+     "poseTypes": ["SLEEP"],
+     "animations": ["q.bedrock('yourpokemon', 'sleep')"]
+   }
+  }
+}

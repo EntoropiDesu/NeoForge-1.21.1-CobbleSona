@@ -1,0 +1,25 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+        {
+            "id": "jack_frost",
+            "pokemon": "jack_frost",
+            "presets": [
+                
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "uncommon",
+            "level": "3-11",
+            "weight": 4.0,
+            "condition": {
+                "canSeeSky": false,
+                "biomes": [
+                    
+                ]
+            }
+        }
+    ]
+}
