@@ -63,41 +63,41 @@ public class CobbleSona {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS){
-            event.accept(ModBlocks.COGNITION_BLOCK);
-            event.accept(ModBlocks.MEMENTOS_BLOCK);
-            event.accept(ModBlocks.SOS_BLOCK);
-        }
-
-        if(event.getTabKey() == CreativeModeTabs.COMBAT) {
-            event.accept(ModItems.MASQUERADE_MASK);
-            event.accept(ModItems.KNIGHT_MASK);
-            event.accept(ModItems.TENGU_MASK);
-        }
-
-        if(event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS){
-            event.accept(ModItems.PANCAKES);
-        }
-
-        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS){
-            event.accept(ModItems.WHITE_VELVET_FABRIC);
-            event.accept(ModItems.COGNITIVE_FABRIC);
-        }
-
-        if(event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
-            event.accept(ModBlocks.BURIED_COGNITION);
-            event.accept(ModBlocks.EMBEDDED_COGNITION);
-        }
-
-        if(event.getTabKey() == CreativeModeTabs.REDSTONE_BLOCKS){
-            event.accept(ModBlocks.SLOTH_DOOR);
-            event.accept(ModBlocks.STAMP_BLOCK);
-        }
-
-        if(event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-            event.accept(ModItems.META_NAVIGATOR);
-            event.accept(ModItems.STAMP_CARD);
-        }
+//        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS){
+//            event.accept(ModBlocks.COGNITION_BLOCK);
+//            event.accept(ModBlocks.MEMENTOS_BLOCK);
+//            event.accept(ModBlocks.SOS_BLOCK);
+//        }
+//
+//        if(event.getTabKey() == CreativeModeTabs.COMBAT) {
+//            event.accept(ModItems.MASQUERADE_MASK);
+//            event.accept(ModItems.KNIGHT_MASK);
+//            event.accept(ModItems.TENGU_MASK);
+//        }
+//
+//        if(event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS){
+//            event.accept(ModItems.PANCAKES);
+//        }
+//
+//        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS){
+//            event.accept(ModItems.WHITE_VELVET_FABRIC);
+//            event.accept(ModItems.COGNITIVE_FABRIC);
+//        }
+//
+//        if(event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
+//            event.accept(ModBlocks.BURIED_COGNITION);
+//            event.accept(ModBlocks.EMBEDDED_COGNITION);
+//        }
+//
+//        if(event.getTabKey() == CreativeModeTabs.REDSTONE_BLOCKS){
+//            event.accept(ModBlocks.SLOTH_DOOR);
+//            event.accept(ModBlocks.STAMP_BLOCK);
+//        }
+//
+//        if(event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+//            event.accept(ModItems.META_NAVIGATOR);
+//            event.accept(ModItems.STAMP_CARD);
+//        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

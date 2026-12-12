@@ -30,6 +30,7 @@ public class ModCreativemodeTabs {
                         output.accept(ModItems.PANCAKES);
 
                         output.accept(ModItems.META_NAVIGATOR);
+                        output.accept(ModItems.STAMP_CARD);
                     }).build());
 
     public static final Supplier<CreativeModeTab> COBBLESONA_BLOCKS_TAB = CREATIVE_MODE_TAB.register("cobblesona_blocks_tab",

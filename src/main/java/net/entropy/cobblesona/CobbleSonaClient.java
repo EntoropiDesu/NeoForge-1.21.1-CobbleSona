@@ -1,6 +1,9 @@
 package net.entropy.cobblesona;
 
+import net.entropy.cobblesona.item.ModItems;
+import net.entropy.cobblesona.item.custom.StampCardItem;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.item.ItemProperties;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
@@ -24,6 +27,12 @@ public class CobbleSonaClient {
 
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
+        // Value is scaled to 0..1 because item properties are clamped to that range.
+        event.enqueueWork(() -> ItemProperties.register(
+                ModItems.STAMP_CARD.get(),
+                StampCardItem.STAGE_PROPERTY,
+                (stack, level, entity, seed) ->
+                        (float) StampCardItem.textureStage(stack) / (StampCardItem.TEXTURE_COUNT - 1)));
 //        // Some client setup code
 //        CobbleSona.LOGGER.info("HELLO FROM CLIENT SETUP");
 //        CobbleSona.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());

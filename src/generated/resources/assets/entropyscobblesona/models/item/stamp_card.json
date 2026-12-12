@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "entropyscobblesona:item/stamp_card_1",
+      "predicate": {
+        "entropyscobblesona:stamp_stage": 0.16666667
+      }
+    },
+    {
+      "model": "entropyscobblesona:item/stamp_card_2",
+      "predicate": {
+        "entropyscobblesona:stamp_stage": 0.33333334
+      }
+    },
+    {
+      "model": "entropyscobblesona:item/stamp_card_3",
+      "predicate": {
+        "entropyscobblesona:stamp_stage": 0.5
+      }
+    },
+    {
+      "model": "entropyscobblesona:item/stamp_card_4",
+      "predicate": {
+        "entropyscobblesona:stamp_stage": 0.6666667
+      }
+    },
+    {
+      "model": "entropyscobblesona:item/stamp_card_5",
+      "predicate": {
+        "entropyscobblesona:stamp_stage": 0.8333333
+      }
+    },
+    {
+      "model": "entropyscobblesona:item/stamp_card_6",
+      "predicate": {
+        "entropyscobblesona:stamp_stage": 1.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "entropyscobblesona:item/stamp_card_0"
+  }
+}
