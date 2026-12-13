@@ -23,6 +23,7 @@ public class ModItems {
 
     public static final DeferredItem<Item> STAMP_CARD = ITEMS.register("stamp_card",
             () -> new StampCardItem(new Item.Properties()
+                    .stacksTo(1)
                     .component(ModDataComponents.STAMPCOUNT, 0)));
 
     public static final DeferredItem<Item> MASQUERADE_MASK = ITEMS.register("masquerade_mask",
