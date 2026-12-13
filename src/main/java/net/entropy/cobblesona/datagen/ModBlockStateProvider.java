@@ -7,6 +7,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
+import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.registries.DeferredBlock;
 
@@ -20,8 +21,8 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(ModBlocks.COGNITION_BLOCK);
         blockWithItem(ModBlocks.SOS_BLOCK);
         blockWithItem(ModBlocks.MEMENTOS_BLOCK);
-        blockWithItem(ModBlocks.EMBEDDED_COGNITION);
-        blockWithItem(ModBlocks.BURIED_COGNITION);
+        oreBlockWithItem(ModBlocks.EMBEDDED_COGNITION);
+        buriedBlockWithItem(ModBlocks.BURIED_COGNITION);
 
         doorBlockWithRenderType(ModBlocks.SLOTH_DOOR.get(), modLoc("block/sloth_door_bottom"), modLoc("block/sloth_door_top"), "cutout");
 
@@ -42,5 +43,32 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
     private void blockWithItem(DeferredBlock<?> deferredBlock) {
         simpleBlockWithItem(deferredBlock.get(), cubeAll(deferredBlock.get()));
+    }
+
+    // To blend in with stone
+    private void oreBlockWithItem(DeferredBlock<?> deferredBlock) {
+        ModelFile model = cubeAll(deferredBlock.get());
+        ModelFile mirrored = models()
+                .withExistingParent(deferredBlock.getId().getPath() + "_mirrored", mcLoc("block/cube_mirrored_all"))
+                .texture("all", blockTexture(deferredBlock.get()));
+
+        simpleBlock(deferredBlock.get(),
+                new ConfiguredModel(model),
+                new ConfiguredModel(mirrored),
+                new ConfiguredModel(model, 0, 180, false),
+                new ConfiguredModel(mirrored, 0, 180, false));
+        simpleBlockItem(deferredBlock.get(), model);
+    }
+
+    // To blend in with dirt
+    private void buriedBlockWithItem(DeferredBlock<?> deferredBlock) {
+        ModelFile model = cubeAll(deferredBlock.get());
+
+        simpleBlock(deferredBlock.get(),
+                new ConfiguredModel(model),
+                new ConfiguredModel(model, 0, 90, false),
+                new ConfiguredModel(model, 0, 180, false),
+                new ConfiguredModel(model, 0, 270, false));
+        simpleBlockItem(deferredBlock.get(), model);
     }
 }

@@ -1,7 +1,20 @@
 {
   "variants": {
-    "": {
-      "model": "entropyscobblesona:block/embedded_cognition"
-    }
+    "": [
+      {
+        "model": "entropyscobblesona:block/embedded_cognition"
+      },
+      {
+        "model": "entropyscobblesona:block/embedded_cognition_mirrored"
+      },
+      {
+        "model": "entropyscobblesona:block/embedded_cognition",
+        "y": 180
+      },
+      {
+        "model": "entropyscobblesona:block/embedded_cognition_mirrored",
+        "y": 180
+      }
+    ]
   }
 }

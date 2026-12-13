@@ -1,7 +1,21 @@
 {
   "variants": {
-    "": {
-      "model": "entropyscobblesona:block/buried_cognition"
-    }
+    "": [
+      {
+        "model": "entropyscobblesona:block/buried_cognition"
+      },
+      {
+        "model": "entropyscobblesona:block/buried_cognition",
+        "y": 90
+      },
+      {
+        "model": "entropyscobblesona:block/buried_cognition",
+        "y": 180
+      },
+      {
+        "model": "entropyscobblesona:block/buried_cognition",
+        "y": 270
+      }
+    ]
   }
 }
