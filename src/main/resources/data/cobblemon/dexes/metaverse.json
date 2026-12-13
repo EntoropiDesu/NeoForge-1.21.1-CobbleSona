@@ -1,0 +1,8 @@
+{
+  "type": "cobblemon:simple_pokedex_def",
+  "id": "cobblemon:metaverse",
+  "sortOrder": 100,
+  "entries": [
+    "cobblemon:jack_frost"
+  ]
+}

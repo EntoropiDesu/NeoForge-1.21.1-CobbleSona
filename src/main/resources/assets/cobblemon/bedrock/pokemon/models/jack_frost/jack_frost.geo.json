@@ -11,8 +11,7 @@
 				"visible_bounds_offset": [0, 0.75, 0]
 			},
 			"bones": [
-				{
-					"name": "jack_frost",
+				{"name": "root", "pivot": [0, 0, 0]}, {"name": "jack_frost", "parent": "root",
 					"pivot": [0, 0, 0]
 				},
 				{
