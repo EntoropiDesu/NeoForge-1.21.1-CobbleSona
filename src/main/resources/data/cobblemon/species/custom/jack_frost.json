@@ -80,7 +80,27 @@
     "12:powdersnow",
     "13:faketears",
     "15:triattack",
-    "30:icy_wind"
+    "30:icywind",
+    "tm:bodyslam",
+    "tm:encore",
+    "tm:helpinghand",
+    "tm:naturepower",
+    "tm:round",
+    "tm:snore",
+    "tm:sleeptalk",
+    "tm:swagger",
+    "tm:workup",
+    "tm:rest",
+    "tm:icepunch",
+    "tm:icespinner",
+    "tm:snowscape",
+    "tm:bodypress",
+    "tm:faketears",
+    "tm:snarl",
+    "tm:taunt",
+    "tutor:blizzard",
+    "tutor:auroraveil",
+    "tutor:blizzard"
   ],
   "labels": [
     "custom"
