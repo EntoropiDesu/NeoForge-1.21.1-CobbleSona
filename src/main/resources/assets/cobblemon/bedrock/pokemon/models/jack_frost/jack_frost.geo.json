@@ -7,11 +7,17 @@
 				"texture_width": 64,
 				"texture_height": 64,
 				"visible_bounds_width": 3,
-				"visible_bounds_height": 2.5,
-				"visible_bounds_offset": [0, 0.75, 0]
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
 			},
 			"bones": [
-				{"name": "root", "pivot": [0, 0, 0]}, {"name": "jack_frost", "parent": "root",
+				{
+					"name": "root",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "jack_frost",
+					"parent": "root",
 					"pivot": [0, 0, 0]
 				},
 				{
