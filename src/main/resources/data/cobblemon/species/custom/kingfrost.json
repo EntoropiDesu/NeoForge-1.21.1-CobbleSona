@@ -5,7 +5,7 @@
   "primaryType": "ice",
   "abilities": [
     "thickfat",
-    "icebody",
+    "refrigerate",
     "h:slushrush"
   ],
   "baseStats": {
@@ -67,6 +67,12 @@
     "13:faketears",
     "15:triattack",
     "30:icywind",
+    "42:icywind",
+    "61:healorder",
+    "61:defendorder",
+    "61:icebeam",
+    "62:kingsshield",
+    "66:gigaimpact",
     "tm:bodyslam",
     "tm:encore",
     "tm:helpinghand",
@@ -88,7 +94,8 @@
     "tm:icywind",
     "tutor:blizzard",
     "tutor:auroraveil",
-    "tutor:darkestlariat"
+    "tutor:darkestlariat",
+    "tutor:bellydrum"
   ],
   "labels": [
     "custom"

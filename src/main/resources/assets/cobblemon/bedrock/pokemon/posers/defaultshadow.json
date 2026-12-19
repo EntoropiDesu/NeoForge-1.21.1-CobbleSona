@@ -2,7 +2,7 @@
   "rootBone": "root",
   "head": "head",
   "portraitScale": 1.4,
-  "portraitTranslation": [ 0, 0.1, 0 ],
+  "portraitTranslation": [ 0, -0.3, 0 ],
   "profileScale": 0.8,
   "profileTranslation": [ 0, 0.5, 0 ],
   "poses": {

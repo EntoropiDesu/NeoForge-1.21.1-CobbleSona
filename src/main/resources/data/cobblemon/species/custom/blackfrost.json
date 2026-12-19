@@ -5,8 +5,8 @@
   "primaryType": "ice",
   "secondaryType": "dark",
   "abilities": [
-    "thickfat",
-    "icebody",
+    "thermalexchange",
+    "superluck",
     "h:slushrush"
   ],
   "baseStats": {
@@ -70,6 +70,9 @@
     "15:triattack",
     "20:bite",
     "30:icywind",
+    "67:blizzard",
+    "68:nastyplot",
+    "72:sheercold",
     "tm:bodyslam",
     "tm:encore",
     "tm:helpinghand",
@@ -91,7 +94,8 @@
     "tm:icywind",
     "tutor:blizzard",
     "tutor:auroraveil",
-    "tutor:darkestlariat"
+    "tutor:darkestlariat",
+    "tutor:bellydrum"
   ],
   "labels": [
     "custom"
