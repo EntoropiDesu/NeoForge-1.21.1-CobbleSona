@@ -1,0 +1,169 @@
+{
+  "implemented": true,
+  "name": "jackfrost",
+  "nationalPokedexNumber": 8034,
+  "primaryType": "ice",
+  "abilities": [
+    "thickfat",
+    "icebody",
+    "h:slushrush"
+  ],
+  "baseStats": {
+	"hp": 50,
+	"attack": 57,
+	"defence": 50,
+	"special_attack": 65,
+	"special_defence": 50,
+	"speed": 65
+  },
+  "catchRate": 3,
+  "maleRatio": 1,
+  "shoulderMountable": false,
+  "baseExperienceYield": 64,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 15,
+  "eggGroups": [
+	"undiscovered"
+  ],
+  "behaviour": {
+   "herd": {
+      "maxSize": "5",
+      "toleratedLeaders": [
+        {
+          "pokemon": "jackfrost",
+          "tier": 1
+        }
+      ]
+    },
+	"resting": {
+     "canSleep": true,
+     "willSleepOnBed": false,
+     "depth": "normal",
+     "light": "0-4"
+   },
+   "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": false,
+      "willFlee": true
+    },
+    "moving": {
+     "walk": {
+       "walkSpeed": 0.3
+     },
+      "swim": {
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      },
+	    "fly": {
+        "canFly": false
+      }
+    }
+  },
+  "drops": {
+    "amount": "2",
+    "entries": [
+      {
+        "item": "minecraft:snowball",
+        "quantityRange": "1-2",
+        "percentage": 66
+      },
+      {
+        "item": "minecraft:blue_wool",
+        "percentage": 5
+      }
+    ]
+  },
+  "moves": [
+    "1:iceshard",
+    "1:leer",
+    "1:refresh",
+    "12:powdersnow",
+    "13:faketears",
+    "15:triattack",
+    "30:icywind",
+    "tm:bodyslam",
+    "tm:encore",
+    "tm:helpinghand",
+    "tm:naturepower",
+    "tm:round",
+    "tm:snore",
+    "tm:sleeptalk",
+    "tm:swagger",
+    "tm:workup",
+    "tm:rest",
+    "tm:icepunch",
+    "tm:icespinner",
+    "tm:snowscape",
+    "tm:bodypress",
+    "tm:faketears",
+    "tm:snarl",
+    "tm:taunt",
+    "tm:triattack",
+    "tm:icywind",
+    "tutor:blizzard",
+    "tutor:auroraveil",
+    "tutor:darkestlariat"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.jackfrost.desc1",
+    "cobblemon.species.jackfrost.desc2"
+  ],
+  "evolutions": [
+    {
+      "id": "jackfrost_blackfrost",
+      "variant": "level_up",
+      "result": "blackfrost",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 20
+        },
+        {
+          "variant": "has_move_type",
+          "type": "dark"
+        }
+      ]
+    },
+    {
+      "id": "jackfrost_kingfrost",
+      "variant": "level_up",
+      "result": "kingfrost",
+      "consumeHeldItem": true,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 20
+        },
+        {
+          "variant": "held_item",
+          "itemCondition": "cobblemon:kings_rock"
+        }
+      ]
+    }
+  ],
+  "baseScale": 1.5,
+  "hitbox": {
+    "width": 0.7,
+    "height": 1.0,
+    "fixed": false
+  },
+  "baseFriendship": 100,
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 1,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "height": 16,
+  "weight": 510,
+  "aspects": [],
+  "cannotDynamax": false
+}

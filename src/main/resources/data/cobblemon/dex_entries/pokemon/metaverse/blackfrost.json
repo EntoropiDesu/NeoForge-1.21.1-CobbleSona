@@ -1,0 +1,10 @@
+{
+  "id": "cobblemon:blackfrost",
+  "speciesId": "cobblemon:blackfrost",
+  "forms": [
+    { "displayForm": "Normal", "unlockForms": ["Normal"] }
+  ],
+  "conditionAspects": [],
+  "displayAspects": [],
+  "variations": []
+}

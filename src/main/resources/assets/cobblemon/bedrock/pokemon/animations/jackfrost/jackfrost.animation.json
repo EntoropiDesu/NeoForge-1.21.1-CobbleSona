@@ -1,14 +1,14 @@
 {
 	"format_version": "1.8.0",
 	"animations": {
-		"animation.jack_frost.cry": {
+		"animation.jackfrost.cry": {
 			"animation_length": 1.0,
 			"sound_effects": {
-				"0.0": {"effect": "pokemon.jack_frost.cry"}
+				"0.0": {"effect": "pokemon.jackfrost.cry"}
 			},
 			"bones": {}
 		},
-		"animation.jack_frost.ground_idle": {
+		"animation.jackfrost.ground_idle": {
 			"loop": true,
 			"animation_length": 4.5,
 			"bones": {

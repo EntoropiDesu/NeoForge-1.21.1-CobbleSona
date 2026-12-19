@@ -1,7 +1,7 @@
 {
   "implemented": true,
-  "name": "jack_frost",
-  "nationalPokedexNumber": 8034,
+  "name": "kingfrost",
+  "nationalPokedexNumber": 8036,
   "primaryType": "ice",
   "abilities": [
     "thickfat",
@@ -9,52 +9,38 @@
     "h:slushrush"
   ],
   "baseStats": {
-	"hp": 50,
-	"attack": 57,
-	"defence": 50,
-	"special_attack": 65,
-	"special_defence": 50,
-	"speed": 65
+    "hp": 100,
+    "attack": 70,
+    "defence": 85,
+    "special_attack": 100,
+    "special_defence": 85,
+    "speed": 45
   },
-  "catchRate": 3,
+  "catchRate": 45,
   "maleRatio": 1,
   "shoulderMountable": false,
-  "baseExperienceYield": 64,
+  "baseExperienceYield": 170,
   "experienceGroup": "medium_fast",
   "eggCycles": 15,
   "eggGroups": [
-	"undiscovered"
+    "undiscovered"
   ],
   "behaviour": {
-   "herd": {
-      "maxSize": "5",
-      "toleratedLeaders": [
-        {
-          "pokemon": "jack_frost",
-          "tier": 1
-        }
-      ]
-    },
-	"resting": {
-     "canSleep": true,
-     "willSleepOnBed": false,
-     "depth": "normal",
-     "light": "0-4"
-   },
-   "combat": {
-      "willDefendSelf": true,
-      "willDefendOwner": false,
-      "willFlee": true
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "0-4"
     },
     "moving": {
-     "walk": {
-       "walkSpeed": 0.3
-     },
+      "walk": {
+        "walkSpeed": 0.25
+      },
       "swim": {
         "canSwimInWater": false,
         "canBreatheUnderwater": false
       },
-	    "fly": {
+      "fly": {
         "canFly": false
       }
     }
@@ -64,7 +50,7 @@
     "entries": [
       {
         "item": "minecraft:snowball",
-        "quantityRange": "1-2",
+        "quantityRange": "1-3",
         "percentage": 66
       },
       {
@@ -108,28 +94,28 @@
     "custom"
   ],
   "pokedex": [
-    "cobblemon.species.jack_frost.desc1",
-    "cobblemon.species.jack_frost.desc2"
+    "cobblemon.species.kingfrost.desc1",
+    "cobblemon.species.kingfrost.desc2"
   ],
-  "evolutions": [
-  ],
+  "preEvolution": "jackfrost",
+  "evolutions": [],
   "baseScale": 1.5,
   "hitbox": {
-    "width": 0.7,
-    "height": 1.0,
+    "width": 0.9,
+    "height": 1.3,
     "fixed": false
   },
   "baseFriendship": 100,
   "evYield": {
-    "hp": 0,
+    "hp": 1,
     "attack": 0,
     "defence": 0,
     "special_attack": 1,
     "special_defence": 0,
     "speed": 0
   },
-  "height": 16,
-  "weight": 510,
+  "height": 20,
+  "weight": 1200,
   "aspects": [],
   "cannotDynamax": false
 }

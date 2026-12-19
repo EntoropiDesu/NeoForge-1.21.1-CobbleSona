@@ -1,6 +1,6 @@
 {
-  "id": "cobblemon:jack_frost",
-  "speciesId": "cobblemon:jack_frost",
+  "id": "cobblemon:kingfrost",
+  "speciesId": "cobblemon:kingfrost",
   "forms": [
     { "displayForm": "Normal", "unlockForms": ["Normal"] }
   ],

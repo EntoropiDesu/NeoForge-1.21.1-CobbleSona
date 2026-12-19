@@ -1,0 +1,19 @@
+{
+ "species": "cobblemon:kingfrost",
+ "order": 0,
+ "variations": [
+   {
+     "aspects": [],
+     "poser": "cobblemon:defaultshadow",
+     "model": "cobblemon:defaultshadow.geo",
+     "texture": "cobblemon:textures/pokemon/defaultshadow/defaultshadow.png",
+     "layers": []
+   },
+   {
+     "aspects": [
+       "shiny"
+     ],
+     "texture": "cobblemon:textures/pokemon/defaultshadow/defaultshadow_shiny.png"
+   }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+  "implemented": true,
+  "name": "blackfrost",
+  "nationalPokedexNumber": 8035,
+  "primaryType": "ice",
+  "secondaryType": "dark",
+  "abilities": [
+    "thickfat",
+    "icebody",
+    "h:slushrush"
+  ],
+  "baseStats": {
+    "hp": 70,
+    "attack": 90,
+    "defence": 70,
+    "special_attack": 95,
+    "special_defence": 70,
+    "speed": 90
+  },
+  "catchRate": 45,
+  "maleRatio": 1,
+  "shoulderMountable": false,
+  "baseExperienceYield": 170,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 15,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "0-4"
+    },
+    "moving": {
+      "walk": {
+        "walkSpeed": 0.3
+      },
+      "swim": {
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      },
+      "fly": {
+        "canFly": false
+      }
+    }
+  },
+  "drops": {
+    "amount": "2",
+    "entries": [
+      {
+        "item": "minecraft:snowball",
+        "quantityRange": "1-2",
+        "percentage": 66
+      },
+      {
+        "item": "minecraft:black_wool",
+        "percentage": 5
+      }
+    ]
+  },
+  "moves": [
+    "1:iceshard",
+    "1:leer",
+    "1:refresh",
+    "1:snarl",
+    "12:powdersnow",
+    "13:faketears",
+    "15:triattack",
+    "20:bite",
+    "30:icywind",
+    "tm:bodyslam",
+    "tm:encore",
+    "tm:helpinghand",
+    "tm:naturepower",
+    "tm:round",
+    "tm:snore",
+    "tm:sleeptalk",
+    "tm:swagger",
+    "tm:workup",
+    "tm:rest",
+    "tm:icepunch",
+    "tm:icespinner",
+    "tm:snowscape",
+    "tm:bodypress",
+    "tm:faketears",
+    "tm:snarl",
+    "tm:taunt",
+    "tm:triattack",
+    "tm:icywind",
+    "tutor:blizzard",
+    "tutor:auroraveil",
+    "tutor:darkestlariat"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.blackfrost.desc1",
+    "cobblemon.species.blackfrost.desc2"
+  ],
+  "preEvolution": "jackfrost",
+  "evolutions": [],
+  "baseScale": 1.5,
+  "hitbox": {
+    "width": 0.7,
+    "height": 1.0,
+    "fixed": false
+  },
+  "baseFriendship": 50,
+  "evYield": {
+    "hp": 0,
+    "attack": 1,
+    "defence": 0,
+    "special_attack": 1,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "height": 16,
+  "weight": 600,
+  "aspects": [],
+  "cannotDynamax": false
+}

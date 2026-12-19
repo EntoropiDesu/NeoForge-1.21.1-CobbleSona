@@ -6,18 +6,18 @@
   "profileScale": 0.8,
   "profileTranslation": [ 0, 0.45, 0 ],
   "animations": {
-    "cry": "q.bedrock_stateful('jack_frost', 'cry')"
+    "cry": "q.bedrock_stateful('jackfrost', 'cry')"
   },
   "poses": {
    "battle-standing": {
       "poseTypes": ["STAND"],
       "isBattle": true,
-      "animations": ["q.look('head')", "q.bedrock('jack_frost', 'ground_idle')"]
+      "animations": ["q.look('head')", "q.bedrock('jackfrost', 'ground_idle')"]
     },
     "standing": {
       "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
       "isBattle": false,
-      "animations": ["q.look('head')", "q.bedrock('jack_frost', 'ground_idle')"]
+      "animations": ["q.look('head')", "q.bedrock('jackfrost', 'ground_idle')"]
     }
   }
 }

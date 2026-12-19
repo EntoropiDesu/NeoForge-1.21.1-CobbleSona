@@ -19,15 +19,15 @@
    "battle-standing": {
       "poseTypes": ["STAND"],
       "isBattle": true,
-      "animations": ["q.look('head_ai')", "q.bedrock('jack_frost', 'ground_idle')"],
-      "quirks": ["q.bedrock_quirk('jack_frost', 'blink')"]
+      "animations": ["q.look('head_ai')", "q.bedrock('jackfrost', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('jackfrost', 'blink')"]
     },
     "battle-flying": {
       "poseTypes": ["HOVER"],
       "isBattle": true,
       "animations": [
         "q.look('head_ai')",
-        "q.bedrock('jack_frost', 'ground_idle')"
+        "q.bedrock('jackfrost', 'ground_idle')"
       ],
       "quirks": ["q.bedrock_quirk('yourpokemon', 'blink')"],
       "namedAnimations": {

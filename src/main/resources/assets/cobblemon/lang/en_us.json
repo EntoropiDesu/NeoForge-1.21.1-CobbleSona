@@ -1,6 +1,12 @@
 {
 	"cobblemon.species.jackfrost.name": "Jack Frost",
 	"cobblemon.ui.pokedex.region.metaverse": "Metaverse",
-	"cobblemon.species.jack_frost.desc1": "A winter fairy of European descent. He leaves ice patterns on windows and nips people's noses.",
-	"cobblemon.species.jack_frost.desc2": "Though normally an innocent creature, he will freeze his victims to death if provoked."
+	"cobblemon.species.jackfrost.desc1": "A winter fairy of European descent. He leaves ice patterns on windows and nips people's noses.",
+	"cobblemon.species.jackfrost.desc2": "Though normally an innocent creature, he will freeze his victims to death if provoked.",
+	"cobblemon.species.blackfrost.name": "Black Frost",
+	"cobblemon.species.blackfrost.desc1": "A Jack Frost that yearned for evil.",
+	"cobblemon.species.blackfrost.desc2": "This powerful demon is born when a cute Jack Frost remembers its nature as a demon.",
+	"cobblemon.species.kingfrost.name": "King Frost",
+	"cobblemon.species.kingfrost.desc1": "The king of snow who rules over an infinite number of Jack Frosts.",
+	"cobblemon.species.kingfrost.desc2": "He has the power to freeze the entire world, but is unaware of it due to his naive personality."
 }
