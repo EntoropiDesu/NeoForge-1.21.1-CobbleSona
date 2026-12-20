@@ -1,5 +1,8 @@
 {
 	"pokemon.jackfrost.cry": {
 		"sounds": ["cobblemon:pokemon/jackfrost/jackfrost_cry"]
+	},
+	"pokemon.blackfrost.cry": {
+		"sounds": ["cobblemon:pokemon/blackfrost/blackfrost_cry"]
 	}
 }

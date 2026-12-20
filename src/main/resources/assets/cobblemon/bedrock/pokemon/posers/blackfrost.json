@@ -1,0 +1,23 @@
+{
+  "rootBone": "root",
+  "head": "head",
+  "portraitScale": 1.6,
+  "portraitTranslation": [ 0, 0.3, 0 ],
+  "profileScale": 0.8,
+  "profileTranslation": [ 0, 0.45, 0 ],
+  "animations": {
+    "cry": "q.bedrock_stateful('blackfrost', 'cry')"
+  },
+  "poses": {
+   "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('blackfrost', 'ground_idle')"]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('blackfrost', 'ground_idle')"]
+    }
+  }
+}
