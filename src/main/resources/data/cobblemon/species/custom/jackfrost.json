@@ -106,7 +106,8 @@
     "tutor:bellydrum"
   ],
   "labels": [
-    "custom"
+    "custom",
+    "persona"
   ],
   "pokedex": [
     "cobblemon.species.jackfrost.desc1",
@@ -118,11 +119,13 @@
       "variant": "level_up",
       "result": "blackfrost",
       "consumeHeldItem": false,
-      "learnableMoves": [],
+      "learnableMoves": [
+        "suckerpunch"
+      ],
       "requirements": [
         {
           "variant": "level",
-          "minLevel": 67
+          "minLevel": 41
         },
         {
           "variant": "has_move_type",
@@ -139,7 +142,7 @@
       "requirements": [
         {
           "variant": "level",
-          "minLevel": 61
+          "minLevel": 37
         },
         {
           "variant": "held_item",

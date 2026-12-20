@@ -56,6 +56,11 @@
       {
         "item": "minecraft:blue_wool",
         "percentage": 5
+      },
+      {
+        "item": "minecraft:packed_ice",
+        "quantityRange": "1-2",
+        "percentage": 25
       }
     ]
   },
@@ -67,12 +72,11 @@
     "13:faketears",
     "15:triattack",
     "30:icywind",
-    "42:icywind",
-    "61:healorder",
-    "61:defendorder",
-    "61:icebeam",
-    "62:kingsshield",
-    "66:gigaimpact",
+    "37:healorder",
+    "37:defendorder",
+    "37:icebeam",
+    "38:kingsshield",
+    "42:gigaimpact",
     "tm:bodyslam",
     "tm:encore",
     "tm:helpinghand",
@@ -98,7 +102,8 @@
     "tutor:bellydrum"
   ],
   "labels": [
-    "custom"
+    "custom",
+    "persona"
   ],
   "pokedex": [
     "cobblemon.species.kingfrost.desc1",
@@ -106,10 +111,10 @@
   ],
   "preEvolution": "jackfrost",
   "evolutions": [],
-  "baseScale": 1.5,
+  "baseScale": 2.5,
   "hitbox": {
-    "width": 0.9,
-    "height": 1.3,
+    "width": 0.7,
+    "height": 1.0,
     "fixed": false
   },
   "baseFriendship": 100,

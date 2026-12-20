@@ -5,7 +5,7 @@
   "primaryType": "ice",
   "secondaryType": "dark",
   "abilities": [
-    "thermalexchange",
+    "flashfire",
     "superluck",
     "h:slushrush"
   ],
@@ -65,14 +65,15 @@
     "1:leer",
     "1:refresh",
     "1:snarl",
+    "1:suckerpunch",
     "12:powdersnow",
     "13:faketears",
     "15:triattack",
     "20:bite",
     "30:icywind",
-    "67:blizzard",
-    "68:nastyplot",
-    "72:sheercold",
+    "41:blizzard",
+    "42:nastyplot",
+    "46:sheercold",
     "tm:bodyslam",
     "tm:encore",
     "tm:helpinghand",
@@ -98,7 +99,8 @@
     "tutor:bellydrum"
   ],
   "labels": [
-    "custom"
+    "custom",
+    "persona"
   ],
   "pokedex": [
     "cobblemon.species.blackfrost.desc1",
